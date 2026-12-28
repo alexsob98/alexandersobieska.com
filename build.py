@@ -27,7 +27,7 @@ BOOKING = "https://zcal.co/alexandersobieska/work"
 SCHOLAR = "https://scholar.google.com/citations?user=eD-d6CwAAAAJ"
 ORCID = "https://orcid.org/0009-0003-1473-8161"
 LINKEDIN = "https://www.linkedin.com/in/alexandersobieska/"
-TUM_PAGE = "https://get.med.tum.de/people/alexander-sobieska/"
+TUM_PAGE = "https://www.pm.mh.tum.de/en/ethics/institute/team/alexander-sobieska/"
 PHOTO = "/img/alexander-sobieska.jpg"
 HARMONY_URL = "https://portal.fis.tum.de/en/projects/harmony-health-related-mis-information-on-social-media-and-its-im/"
 CHAIR_URL = "https://www.pm.mh.tum.de/en/ethics/institute/team/marcello-ienca/"
@@ -195,13 +195,13 @@ AWARDS = [
     ("2016–2020", "Scholar, Studienstiftung des Deutschen Volkes"),
 ]
 
-SHORT_BIO = ("Alexander Sobieska is a doctoral researcher at the Chair of Ethics of AI and Neuroscience at the Technical University of Munich, supervised by Marcello Ienca. "
+SHORT_BIO = ("Alexander Sobieska is a doctoral researcher at the Professorship of Ethics of AI and Neuroscience at the Technical University of Munich, supervised by Marcello Ienca. "
              "He works on the HARMONY project, which studies health information on TikTok among young adults, using data that users donate from their own accounts. "
              "His work combines computational text analysis, surveys and ethics. From October 2025 to January 2026 he was a Fulbright Visiting Scholar at the Stanford Social Media Lab. "
              "He trained in psychology and political science.")
 
 LONG_BIO = [
-    "Alexander Sobieska is a doctoral researcher at the Institute of History and Ethics in Medicine at the Technical University of Munich (TUM), in Marcello Ienca's Chair of Ethics of AI and Neuroscience. His thesis develops computational methods for bioethics: ways to study public discussion, misinformation and ethical questions in media that algorithms curate.",
+    "Alexander Sobieska is a doctoral researcher at the Institute of Ethics in Medicine and Technology at the Technical University of Munich (TUM), in Marcello Ienca's Professorship of Ethics of AI and Neuroscience. His thesis develops computational methods for bioethics: ways to study public discussion, misinformation and ethical questions in media that algorithms curate.",
     "Most of his current work is part of HARMONY, a project on health-related information and misinformation on social media and its effect on young adults. HARMONY is run by TUM and Eindhoven University of Technology, with the Stanford Social Media Lab and UNICEF. Participants donate their TikTok data, which shows every video their feed served them and how long each one stayed on screen, and they answer surveys about their health and wellbeing. This lets him compare what the platform sends a person with what that person actually watches.",
     "He is also project manager of TikTalks, run by the Responsible Technology Hub with TUM and funded by the Bavarian State Ministry for Family, Labour and Social Affairs. TikTalks I (2024–2026) collected survey answers from young adults in Bavaria and let them use new TikTok study accounts for a week; TikTalks II (2026–2027) brings the results to the public and to researchers, through an expert workshop and an international conference. With Marcello Ienca and Giorgio Gilestro (Imperial College London) he also works on a study of how AI chatbots answer questions about contested historical events in different languages.",
     "From October 2025 to January 2026 he was a Fulbright Visiting Scholar at the Stanford Social Media Lab, hosted by Jeff Hancock and Sunny Xun Liu. He holds an M.Sc. in Politics and Technology from TUM and a B.Sc. in Psychology from LMU Munich, and was a scholar of the Studienstiftung des Deutschen Volkes and TUM: Junge Akademie. He teaches medical ethics at TUM.",
@@ -327,7 +327,7 @@ def layout(path, title, description, active, body, active_theme=None, jsonld=Non
                     f'<link rel="alternate" hreflang="x-default" href="{en_url}">\n')
     locale, alt_locale = ("de_DE", "en_US") if de else ("en_US", "de_DE")
     role = (f'Doktorand<br><a href="{INSTITUTE_URL}">Professur für Ethik der KI und Neurowissenschaften</a><br>Technische Universität München' if de
-            else f'Doctoral researcher<br><a href="{INSTITUTE_URL}">Chair of Ethics of AI and Neuroscience</a><br>Technical University of Munich')
+            else f'Doctoral researcher<br><a href="{INSTITUTE_URL}">Professorship of Ethics of AI and Neuroscience</a><br>Technical University of Munich')
     pron = "er/ihm" if de else "he/him"
     return f"""<!doctype html>
 <html lang="{lang}">
@@ -414,7 +414,7 @@ def page_home(pubs):
     body = f"""
 <div class="mobile-only mobile-intro">
 <img src="{PHOTO}" alt="Portrait of {NAME}" width="132" height="168">
-<div class="role"><span class="muted">he/him</span><br>Doctoral researcher, <a href="{INSTITUTE_URL}">Chair of Ethics of AI and Neuroscience</a>, Technical University of Munich</div>
+<div class="role"><span class="muted">he/him</span><br>Doctoral researcher, <a href="{INSTITUTE_URL}">Professorship of Ethics of AI and Neuroscience</a>, Technical University of Munich</div>
 </div>
 <section>
 <h1 class="lead">{e(LEAD)}</h1>
@@ -455,7 +455,7 @@ def page_home(pubs):
                        "Gesundheitsinformationen", "Fehlinformationen", "Neuroethik", "Radikalisierung", "Datenspende"],
         "knowsLanguage": ["en", "de"],
         "worksFor": {"@type": "CollegeOrUniversity", "name": "Technical University of Munich", "alternateName": "Technische Universität München",
-                     "department": {"@type": "Organization", "name": "Institute of History and Ethics in Medicine", "alternateName": "Institut für Geschichte und Ethik der Medizin", "url": INSTITUTE_URL}},
+                     "department": {"@type": "Organization", "name": "Institute of Ethics in Medicine and Technology", "alternateName": "Institut für Ethik der Medizin und Technologie", "url": INSTITUTE_URL}},
         "workLocation": {"@type": "Place", "address": {"@type": "PostalAddress", "addressLocality": "Munich", "addressCountry": "DE"}},
         "sameAs": [SCHOLAR, ORCID, LINKEDIN, TUM_PAGE],
     }
@@ -543,7 +543,7 @@ def page_de():
 </div>
 <section>
 <h1 class="lead">Ich untersuche, was Menschen in Social-Media-Feeds über Gesundheit und das Gehirn zu sehen bekommen und was sie davon tatsächlich ansehen.</h1>
-<p class="intro">Ich bin Doktorand an der Professur für Ethik der KI und Neurowissenschaften (Institut für Geschichte und Ethik der Medizin) der Technischen Universität München; betreut werde ich von <a href="{CHAIR_URL}">Marcello Ienca</a>. Ich arbeite im Projekt <a href="{HARMONY_URL}">HARMONY</a>, das untersucht, welche Gesundheitsinformationen und Fehlinformationen junge Erwachsene auf TikTok erreichen. Grundlage sind Datenspenden der Teilnehmenden aus ihren eigenen TikTok-Konten. Dabei verbinde ich computergestützte Textanalyse, Befragungen und Ethik. Von Oktober 2025 bis Januar 2026 war ich Fulbright-Gastwissenschaftler am <a href="{SML_URL}">Stanford Social Media Lab</a>.</p>
+<p class="intro">Ich bin Doktorand an der Professur für Ethik der KI und Neurowissenschaften (Institut für Ethik der Medizin und Technologie) der Technischen Universität München; betreut werde ich von <a href="{CHAIR_URL}">Marcello Ienca</a>. Ich arbeite im Projekt <a href="{HARMONY_URL}">HARMONY</a>, das untersucht, welche Gesundheitsinformationen und Fehlinformationen junge Erwachsene auf TikTok erreichen. Grundlage sind Datenspenden der Teilnehmenden aus ihren eigenen TikTok-Konten. Dabei verbinde ich computergestützte Textanalyse, Befragungen und Ethik. Von Oktober 2025 bis Januar 2026 war ich Fulbright-Gastwissenschaftler am <a href="{SML_URL}">Stanford Social Media Lab</a>.</p>
 </section>
 <div class="mobile-only mobile-contact">
 {contact_links("de")}
@@ -705,12 +705,12 @@ def talks_block():
 
 
 IMPRESSUM_ADDRESS = ["Alexander Sobieska", "c/o Technische Universität München",
-                     "Institut für Geschichte und Ethik der Medizin", "Ismaninger Straße 22",
+                     "Institut für Ethik der Medizin und Technologie", "Ismaninger Straße 22",
                      "81675 München", "Deutschland"]
 
 PRIVACY_DE = [
     ("1. Verantwortlicher", [
-        "Verantwortlich für die Datenverarbeitung auf dieser Website ist Alexander Sobieska, c/o Technische Universität München, Institut für Geschichte und Ethik der Medizin, Ismaninger Straße 22, 81675 München, E-Mail: alexander.sobieska@tum.de. Diese Website ist ein privates Angebot und keine Website der Technischen Universität München."]),
+        "Verantwortlich für die Datenverarbeitung auf dieser Website ist Alexander Sobieska, c/o Technische Universität München, Institut für Ethik der Medizin und Technologie, Ismaninger Straße 22, 81675 München, E-Mail: alexander.sobieska@tum.de. Diese Website ist ein privates Angebot und keine Website der Technischen Universität München."]),
     ("2. Keine Cookies, keine Analyse", [
         "Diese Website setzt keine Cookies, speichert nichts auf Ihrem Endgerät und verwendet keine Analyse- oder Tracking-Werkzeuge. Schriftarten werden von dieser Website selbst geladen; Inhalte anderer Anbieter sind nicht eingebunden."]),
     ("3. Hosting bei GitHub Pages", [
@@ -727,12 +727,12 @@ PRIVACY_DE = [
         "Sie haben außerdem das Recht, sich bei einer Datenschutz-Aufsichtsbehörde zu beschweren (Art. 77 DSGVO). Für mich zuständig ist das Bayerische Landesamt für Datenschutzaufsicht (BayLDA), Promenade 18, 91522 Ansbach, https://www.lda.bayern.de."]),
     ("7. Weitere Angaben", [
         "Sie sind nicht verpflichtet, Daten bereitzustellen; ohne die technisch notwendigen Angaben kann die Website jedoch nicht angezeigt werden. Eine automatisierte Entscheidungsfindung einschließlich Profiling findet nicht statt.",
-        "Stand: September 2026"]),
+        "Stand: Dezember 2026"]),
 ]
 
 PRIVACY_EN = [
     ("1. Controller", [
-        "The person responsible for data processing on this website is Alexander Sobieska, c/o Technical University of Munich, Institute of History and Ethics in Medicine, Ismaninger Straße 22, 81675 Munich, Germany, email: alexander.sobieska@tum.de. This is a private website, not a website of the Technical University of Munich."]),
+        "The person responsible for data processing on this website is Alexander Sobieska, c/o Technical University of Munich, Institute of Ethics in Medicine and Technology, Ismaninger Straße 22, 81675 Munich, Germany, email: alexander.sobieska@tum.de. This is a private website, not a website of the Technical University of Munich."]),
     ("2. No cookies, no analytics", [
         "This website sets no cookies, stores nothing on your device and uses no analytics or tracking tools. Fonts are loaded from this website itself; no content from other providers is embedded."]),
     ("3. Hosting on GitHub Pages", [
@@ -749,7 +749,7 @@ PRIVACY_EN = [
         "You also have the right to lodge a complaint with a data protection supervisory authority (Art. 77 GDPR). The authority responsible for me is the Bavarian State Office for Data Protection Supervision (BayLDA), Promenade 18, 91522 Ansbach, Germany, https://www.lda.bayern.de."]),
     ("7. Further information", [
         "You are not obliged to provide data, but without the technically necessary information the website cannot be displayed. No automated decision-making, including profiling, takes place.",
-        "Last updated: September 2026"]),
+        "Last updated: December 2026"]),
 ]
 
 

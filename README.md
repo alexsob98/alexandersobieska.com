@@ -14,4 +14,4 @@ Talks with a date in the future appear under "Upcoming" automatically; rebuild a
 ## Notes
 - Font: Schibsted Grotesk (SIL Open Font License, `docs/fonts/OFL.txt`), served from this site, not from Google.
 - `docs/CNAME` holds the domain for GitHub Pages.
-- `/legal/` is a DRAFT: fill in the postal address and check it before launch.
+- `/legal/` (Impressum and privacy notice) is live; it uses the TUM c/o address and the institute name, so update it when either changes.
